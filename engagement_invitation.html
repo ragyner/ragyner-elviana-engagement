@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engagement Invitation: Ragyner & Elviana</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sage: {
+                            50: '#f4f7f4',
+                            100: '#e4ebe4',
+                            500: '#7a9e7e',
+                            800: '#3a533f',
+                            900: '#2c4030',
+                        },
+                        gold: {
+                            DEFAULT: '#d4af37',
+                            light: '#f9f1d8'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        serif: ['Cormorant Garamond', 'serif'],
+                        script: ['Great Vibes', 'cursive'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #f4f7f4;
+            background-image: radial-gradient(#d4af37 0.5px, transparent 0.5px);
+            background-size: 20px 20px;
+            background-attachment: fixed;
+        }
+        .fade-in-up {
+            animation: fadeInUp 1s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        .delay-100 { animation-delay: 100ms; }
+        .delay-200 { animation-delay: 200ms; }
+        .delay-300 { animation-delay: 300ms; }
+        .delay-400 { animation-delay: 400ms; }
+        
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body class="antialiased text-sage-900 min-h-screen flex items-center justify-center p-4">
+
+    <main class="bg-white max-w-md w-full rounded-3xl shadow-2xl overflow-hidden relative border border-sage-100 fade-in-up">
+        
+        <!-- Top decorative element -->
+        <div class="absolute top-0 left-0 w-full h-32 bg-sage-50 rounded-t-3xl border-b border-sage-100 flex justify-center items-start pt-4">
+            <svg class="w-16 h-16 text-sage-500 opacity-50" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+        </div>
+
+        <div class="relative z-10 px-8 pt-12 pb-10 text-center">
+            
+            <p class="font-sans text-sm tracking-[0.2em] text-sage-500 uppercase mb-6 fade-in-up delay-100">
+                You are invited to the engagement of
+            </p>
+
+            <h1 class="font-script text-6xl text-sage-800 mb-2 fade-in-up delay-200" style="line-height: 1.2;">
+                Ragyner <br> <span class="text-4xl">&amp;</span> <br> Elviana
+            </h1>
+
+            <div class="flex items-center justify-center space-x-4 my-8 fade-in-up delay-200">
+                <div class="h-px bg-gold w-12"></div>
+                <div class="w-2 h-2 rounded-full bg-gold"></div>
+                <div class="h-px bg-gold w-12"></div>
+            </div>
+
+            <div class="mb-8 fade-in-up delay-300">
+                <p class="font-serif text-2xl mb-1 text-sage-800 font-semibold">Monday, 31st of August 2026</p>
+                <p class="font-sans text-sm text-sage-500 tracking-widest">11:00 AM</p>
+            </div>
+
+            <div class="mb-10 fade-in-up delay-300">
+                <p class="font-serif text-xl mb-1 text-sage-800">Kampung Rambai</p>
+                <p class="font-sans text-sm text-gray-500 max-w-[200px] mx-auto">
+                    Join us in celebrating this special milestone in our lives.
+                </p>
+            </div>
+
+            <div class="space-y-4 fade-in-up delay-400">
+                <!-- Google Maps Button -->
+                <a href="https://maps.app.goo.gl/VXYuRuVGxX7hEdtp6" target="_blank" rel="noopener noreferrer" 
+                   class="block w-full bg-sage-800 hover:bg-sage-900 text-white font-sans font-medium py-3 px-6 rounded-full transition duration-300 shadow-md shadow-sage-800/30 flex items-center justify-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                    </svg>
+                    Open in Google Maps
+                </a>
+
+                <!-- RSVP/WhatsApp Button (Placeholder number) -->
+                <a href="https://wa.me/?text=Hi%20Ragyner%20and%20Elviana!%20I%20will%20be%20attending%20your%20engagement%20party." target="_blank" rel="noopener noreferrer"
+                   class="block w-full bg-white border border-sage-800 text-sage-800 hover:bg-sage-50 font-sans font-medium py-3 px-6 rounded-full transition duration-300 flex items-center justify-center gap-2">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                    </svg>
+                    RSVP via WhatsApp
+                </a>
+            </div>
+            
+            <p class="font-sans text-xs text-sage-400 mt-6 tracking-wide">
+                We look forward to celebrating with you!
+            </p>
+        </div>
+    </main>
+
+</body>
+</html>
